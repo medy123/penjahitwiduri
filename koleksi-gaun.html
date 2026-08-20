@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="id" class="light">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Koleksi Gaun - Penjahit Widuri</title>
+<meta content="Jelajahi koleksi gaun bespoke Penjahit Widuri, dibuat dengan presisi artisan dan keanggunan abadi." name="description"/>
+<link href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' fill='%23000'/%3E%3Ctext x='32' y='42' font-family='Georgia, serif' font-size='26' fill='%23fff' text-anchor='middle'%3EPW%3C/text%3E%3C/svg%3E" rel="icon"/>
+<meta content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' data: https://lh3.googleusercontent.com; connect-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self'" http-equiv="Content-Security-Policy"/>
+<meta name="view-transition" content="same-origin"/>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:ital,wght@0,100..900;1,100..900&amp;family=Playfair+Display:ital,wght@0,400..900;1,400..900&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="assets/css/tailwind.css" rel="stylesheet"/>
+</head>
+<body class="bg-background text-on-background font-body-md antialiased min-h-screen flex flex-col" data-page="collections">
+<div id="site-header"></div>
+
+<main class="flex-grow max-w-container-max mx-auto px-margin-mobile md:px-margin-desktop py-section-gap">
+  <!-- Page Header -->
+  <div class="text-center mb-16">
+    <h1 class="font-display-lg text-display-lg text-primary mb-4">Koleksi Gaun</h1>
+    <p class="font-body-md text-body-md text-fossil max-w-2xl mx-auto">Jelajahi koleksi pilihan gaun bespoke kami, dibuat dengan presisi artisan dan keanggunan abadi.</p>
+  </div>
+
+  <!-- Filter & Sort Bar -->
+  <div class="flex flex-col md:flex-row justify-between items-center border-t border-b border-surface-variant py-4 mb-12 text-label-lg font-label-lg uppercase">
+    <div class="text-fossil mb-4 md:mb-0" id="product-count"></div>
+    <div class="flex items-center gap-6">
+      <a href="panduan-ukuran.html" class="flex items-center gap-2 text-primary hover:text-taupe transition-colors">
+        <span class="material-symbols-outlined text-[18px]">straighten</span>
+        Size Guide
+      </a>
+      <a href="custom-tailoring.html" class="flex items-center gap-2 text-primary hover:text-taupe transition-colors">
+        <span class="material-symbols-outlined text-[18px]">tune</span>
+        Custom Tailoring
+      </a>
+    </div>
+  </div>
+
+  <!-- Product Grid -->
+  <div id="product-grid" data-grid data-grid-count="#product-count" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-gutter-mobile md:gap-gutter-desktop"></div>
+</main>
+
+<div id="site-footer"></div>
+<script src="assets/js/data.js"></script>
+<script src="assets/js/store.js"></script>
+</body>
+</html>
